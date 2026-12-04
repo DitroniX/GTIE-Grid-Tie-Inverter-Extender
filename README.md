@@ -7,7 +7,7 @@ UPDATE: 20th April 2026.  This evaluation board is no longer supported.
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 
