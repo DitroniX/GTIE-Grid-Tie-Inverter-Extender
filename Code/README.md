@@ -3,10 +3,12 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
 | --- | --- |
-| [GTIE-1 Test Code Status LED](GTIE-1_Test_Code_Status_LED/) | Arduino sketches. |
-| [GTIE 1 Test Code I2C Scanner](GTIE_1_Test_Code_I2C_Scanner/) | Arduino sketches. |
+| [GTIE-1 Test Code Status LED](GTIE-1_Test_Code_Status_LED/) | Exercise the named onboard indicator LED. |
+| [GTIE 1 Test Code I2C Scanner](GTIE_1_Test_Code_I2C_Scanner/) | List addresses that acknowledge on the I²C bus. |
 <!-- /ditronix-code-index -->
 
 **GTIE ESP8266 Grid Tie Inverter Extender**
