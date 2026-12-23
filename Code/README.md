@@ -12,7 +12,7 @@ Use this folder to explore the code and firmware for **GTIE Grid-Tie Inverter Ex
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/gtie/) · [GitHub Wiki](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/wiki)
+[Project overview](https://docs.ditronix.net/projects/gtie/) · [GitHub Wiki](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/wiki/Updates)
 <!-- /ditronix-guide-links -->
 
 ### Inputs, outputs and I²C peripherals

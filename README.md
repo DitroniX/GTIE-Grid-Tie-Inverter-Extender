@@ -5,7 +5,7 @@ UPDATE: 20th April 2026.  This evaluation board is no longer supported.
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/gtie/) · [Code docs](https://docs.ditronix.net/code/GTIE-Grid-Tie-Inverter-Extender/) · [GitHub Wiki](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/wiki)
+[Project overview](https://docs.ditronix.net/projects/gtie/) · [Code docs](https://docs.ditronix.net/code/GTIE-Grid-Tie-Inverter-Extender/) · [GitHub Wiki](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/GTIE-Grid-Tie-Inverter-Extender/wiki/Updates)
 <!-- /ditronix-guide-links -->
 
 ![Display-Type-B](https://ditronix.net/wp-content/uploads/2022/09/GTIE-ESP8266-SDK-v1-2210-103-OLED-scaled.jpg?raw=true)
